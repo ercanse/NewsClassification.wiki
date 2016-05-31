@@ -1,6 +1,7 @@
 ### Multinomial Naive Bayes
 
 Resources:
+* http://www.cs.waikato.ac.nz/ml/publications/2004/kibriya_et_al_cr.pdf
 * http://koasas.kaist.ac.kr/bitstream/10203/16860/1/some%20effective%20techniques%20for%20naive%20bayes%20text%20classification.pdf
 * http://www.cs.cmu.edu/~knigam/papers/multinomial-aaaiws98.pdf
 * https://en.wikipedia.org/wiki/Naive_Bayes_classifier#Multinomial_naive_Bayes
