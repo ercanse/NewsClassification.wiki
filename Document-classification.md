@@ -4,9 +4,9 @@
 * Remove stopwords using NLTK
 
 ## Details
-When number of preprocessed articles reaches a certain amount, archive dump of database.
-Create vocabulary: set of all words making up all articles.
-Divide number of comments over five target classes.
+When number of preprocessed articles reaches a certain amount, archive dump of database.<br/>
+Create vocabulary: set of all words making up all articles.<br/>
+Divide number of comments over five target classes.<br/>
 Create feature vectors for all articles.
 
 ## Techniques
