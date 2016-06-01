@@ -8,4 +8,5 @@
 
 ## Resources
 * [Cross-validation](https://www.quora.com/Should-I-split-my-data-to-train-test-split-or-train-validation-test-subset)
+* [K-fold cross validation](http://www.openml.org/a/estimation-procedures/1)
 * [Fixed validation set](http://stackoverflow.com/questions/13610074/is-there-a-rule-of-thumb-for-how-to-divide-a-dataset-into-training-and-validatio)
