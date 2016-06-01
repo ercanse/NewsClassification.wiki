@@ -3,6 +3,19 @@ Need to create a dictionary (or vocabulary) - the set of all words in all docume
 
 ### Multinomial Naive Bayes
 
+#### Algorithm
+    # Create vocabulary
+    Go through all articles and create a set of all words occurring in them
+    Result: list V of terms sorted alphabetically
+    # Express articles as feature vectors
+    For each article a:
+        Create dictionary
+            Keys are terms in V
+            Values are how much each term occurs in a
+    # Train multinomial NB using these vectors
+    # Store model
+    # Use model for prediction
+
 Resources:
 * http://www.cs.waikato.ac.nz/ml/publications/2004/kibriya_et_al_cr.pdf
 * http://koasas.kaist.ac.kr/bitstream/10203/16860/1/some%20effective%20techniques%20for%20naive%20bayes%20text%20classification.pdf
