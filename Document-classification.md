@@ -5,9 +5,10 @@
 
 ## Details
 When number of preprocessed articles reaches a certain amount, archive dump of database.<br/>
-Create vocabulary: set of all words making up all articles.<br/>
-Divide number of comments over five target classes.<br/>
-Create feature vectors for all articles.
+Create vocabulary: set of all words making up all articles, save to database.<br/>
+Divide number of comments over five target classes, save to database.<br/>
+Create feature vectors for all articles, save to database.<br/>
+Train model, store as pickle file.
 
 ## Techniques
 * [Naive Bayes](https://github.com/S-Ercan/CrackedML/wiki/Naive-Bayes)
