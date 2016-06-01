@@ -13,6 +13,8 @@ Need to create a dictionary (or vocabulary) - the set of all words in all docume
             Keys are terms in V
             Values are how much each term occurs in a
     # Train multinomial NB using these vectors
+    Load list of popularity classes (very low, low, medium, high, very high)
+    Use MultinomialNB from scikit-learn to fit feature vectors to classes
     # Store model
     # Use model for prediction
 
