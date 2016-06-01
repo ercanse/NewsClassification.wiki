@@ -1,7 +1,7 @@
 ## Preprocessing
 * To lowercase
 * Remove punctuation
-* Remove stopwords
+* Remove stopwords using NLTK
 
 ## Techniques
 * [Naive Bayes](https://github.com/S-Ercan/CrackedML/wiki/Naive-Bayes)
