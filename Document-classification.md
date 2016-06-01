@@ -3,6 +3,12 @@
 * Remove punctuation
 * Remove stopwords using NLTK
 
+## Details
+When number of preprocessed articles reaches a certain amount, archive dump of database.
+Create vocabulary: set of all words making up all articles.
+Divide number of comments over five target classes.
+Create feature vectors for all articles.
+
 ## Techniques
 * [Naive Bayes](https://github.com/S-Ercan/CrackedML/wiki/Naive-Bayes)
 
