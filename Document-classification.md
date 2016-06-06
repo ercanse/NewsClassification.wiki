@@ -1,8 +1,3 @@
-## Preprocessing
-* To lowercase
-* Remove punctuation
-* Remove stopwords using NLTK
-
 ## Details
 When number of preprocessed articles reaches a certain amount, archive dump of database.<br/>
 Create vocabulary: set of all words making up all articles, save to database.<br/>
