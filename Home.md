@@ -1,3 +1,15 @@
 Welcome to the NewsClassification wiki!
 
-* [Document classification](https://github.com/S-Ercan/CrackedML/wiki/Document-classification)
+Machine learning project for predicting the popularity of news articles, expressed in number of comments.<br/>
+The news site used is [nu.nl](http://www.nu.nl).
+
+Three main parts:
+* Collecting
+ * Scrape news articles using `lxml`
+ * For scraped articles older than a day, get the number of comments it has received by then
+* Preprocessing
+ * Convert all text to lowercase
+ * Remove punctuation marks
+ * Remove stopwords using NLTK
+* Learning
+ * [Document classification](https://github.com/S-Ercan/CrackedML/wiki/Document-classification)
