@@ -3,7 +3,7 @@ Since five target classes are used, the expected score for randomly predicting c
 
 ## Evaluations
 Below are the results of the evaluations carried out on datasets of different sizes.
-All scores are the average scores of 10-fold stratified cross-validation, repeated 25 times.
+All scores are the average scores of 25 runs of 10-fold stratified cross-validation.
 
 ### Run 1
 Number of feature vectors: 608<br/>
