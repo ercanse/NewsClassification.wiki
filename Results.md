@@ -13,4 +13,4 @@ Mean score: 0.477
 ### Run 2
 Number of feature vectors: 1000<br/>
 Vocabulary size: 18278<br/>
-Mean score: 0.512
+Mean score: 0.516
