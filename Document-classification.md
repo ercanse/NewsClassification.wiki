@@ -1,5 +1,5 @@
 ## Details
-* When number of preprocessed articles reaches a certain amount, archive dump of database.
+The following steps are taken to train a classifier on the collected data:
 * Create vocabulary _V_: set of all words making up all articles, save to database.
 * Divide number of comments over five target classes (from 'very low' to 'very high').<br/>
 Each class should contain an approximately equal number of articles to help keep the datasets balanced.
