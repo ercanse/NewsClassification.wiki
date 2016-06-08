@@ -2,7 +2,7 @@ Welcome to the NewsClassification wiki!
 
 ## Project overview
 NewsClassification is a machine learning project for predicting the popularity of news articles, expressed in number of comments.<br/>
-The news site used is [nu.nl](http://www.nu.nl).
+The news site used is [nu.nl](http://www.nu.nl), the most visited news site in the Netherlands.
 
 ## Details
 The project consists of three main parts:
