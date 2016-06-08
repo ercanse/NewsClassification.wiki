@@ -1,5 +1,5 @@
 ## Baseline
-Since five target classes are used, the expected score for randomly predicting classes for feature vectors is 20%.
+Since five target classes are used, the expected score for randomly predicting classes for feature vectors is 0.2.
 
 ## Evaluations
 Below are the results of the evaluations carried out on datasets of different sizes.
@@ -13,4 +13,4 @@ Mean score: 0.477
 ### Run 2
 Number of feature vectors: 1000<br/>
 Vocabulary size: 18278<br/>
-Mean score: 0.5051
+Mean score: 0.512
