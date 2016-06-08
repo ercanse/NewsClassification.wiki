@@ -6,11 +6,11 @@ Below are the results of the evaluations carried out on datasets of different si
 All scores are the average scores of 10-fold stratified cross-validation, repeated 25 times.
 
 ### Run 1
-Number of feature vectors: 608
-Vocabulary size: 13198
+Number of feature vectors: 608<br/>
+Vocabulary size: 13198<br/>
 Mean score: 0.477
 
 ### Run 2
-Number of feature vectors: 1000
-Vocabulary size: 18278
+Number of feature vectors: 1000<br/>
+Vocabulary size: 18278<br/>
 Mean score: 0.5051
