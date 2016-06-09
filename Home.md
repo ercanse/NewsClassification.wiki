@@ -1,8 +1,9 @@
 Welcome to the NewsClassification wiki!
 
 ## Project overview
-NewsClassification is a machine learning project for predicting the popularity of news articles, expressed in number of comments.<br/>
-The news site used is [nu.nl](http://www.nu.nl), the most visited news site in the Netherlands.
+NewsClassification is a machine learning project in Python for predicting the popularity of news articles, expressed in number of comments.<br/>
+The news site used is [nu.nl](http://www.nu.nl), the most visited news site in the Netherlands.<br/>
+Scraping is done with the `lxml` library, text preprocessing with `NLTK` and machine learning with `scikit-learn`.
 
 ## Details
 The project consists of three main parts:
@@ -12,6 +13,6 @@ The project consists of three main parts:
 * **Preprocessing**
  * Convert all text to lowercase
  * Remove punctuation marks
- * Remove stopwords using NLTK
+ * Remove stopwords using `NLTK`
 * **Learning**
  * [Document classification](https://github.com/S-Ercan/CrackedML/wiki/Document-classification)
