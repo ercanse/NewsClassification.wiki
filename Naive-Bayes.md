@@ -1,6 +1,3 @@
-'Bag-of-words' approach.
-Need to create a dictionary (or vocabulary) - the set of all words in all documents in the dataset.
-
 ### Multinomial Naive Bayes
 
 ### Overview
