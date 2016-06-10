@@ -3,6 +3,15 @@ Need to create a dictionary (or vocabulary) - the set of all words in all docume
 
 ### Multinomial Naive Bayes
 
+### Overview
+Requisites:
+<br />
+
+1. **Feature vectors**<br />
+A list of vectors where each vector represents an article, and each vector entry `i` contains the frequency with which the `i`-th word in the vocabulary occurs in the article
+1. **Target values**<br />
+A list of labels indicating popularity classes: `very_low`, `low`, `medium`, `high`, `very_high`.
+
 #### Algorithm
     # Create vocabulary
     Go through all articles and create a set of all words occurring in them
@@ -12,11 +21,11 @@ Need to create a dictionary (or vocabulary) - the set of all words in all docume
         Create dictionary
             Keys are terms in V
             Values are how much each term occurs in a
-    # Train multinomial NB using these vectors
+    # Train multinomial NB using feature vectors
     Load list of popularity classes (very low, low, medium, high, very high)
-    Use MultinomialNB from scikit-learn to fit feature vectors to classes
-    # Store model
-    # Use model for prediction
+    Use MultinomialNB from scikit-learn to train a classifier on the feature vectors and target classes
+    # Evaluate classifier
+    Evaluate trained classifier using n-fold stratified cross validation
 
 Resources:
 * http://www.cs.waikato.ac.nz/ml/publications/2004/kibriya_et_al_cr.pdf
