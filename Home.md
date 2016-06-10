@@ -19,4 +19,4 @@ The project consists of three main parts:
 
 ## Results
 See [Results](https://github.com/S-Ercan/CrackedML/wiki/Results) for an overview of the results achieved so far.<br />
-Currently, the multinomial Naive Bayes classifier can classify slightly more than 50% of the articles correctly.
+Currently, the multinomial Naive Bayes classifier can classify 50% of the articles correctly.
