@@ -3,14 +3,14 @@ Since five target classes are used, the expected score for randomly predicting c
 
 ## Evaluations
 Below are the results of the evaluations carried out on datasets of different sizes.
-All scores are the average scores of 25 runs of 10-fold stratified cross-validation.
+All scores are the average scores of 10 runs of 10-fold stratified cross-validation.
 
 ### Run 1
 Number of feature vectors: 608<br/>
 Vocabulary size: 13198<br/>
-Mean score: 0.477
+Mean score: 0.478
 
 ### Run 2
 Number of feature vectors: 1000<br/>
 Vocabulary size: 18278<br/>
-Mean score: 0.516
+Mean score: 0.506
