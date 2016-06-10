@@ -8,7 +8,7 @@ All scores are the average scores of 10 runs of 10-fold stratified cross-validat
 ### Run 1
 Number of feature vectors: 608<br/>
 Vocabulary size: 13198<br/>
-Mean score: 0.478
+Mean score: 0.484
 
 ### Run 2
 Number of feature vectors: 1000<br/>
