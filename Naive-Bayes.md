@@ -1,5 +1,9 @@
 ### Multinomial Naive Bayes
 
+The specific Naive Bayes model used in this project is the multinomial Naive Bayes classifier.<br />
+The other model commonly used for text classification is the multivariate model.<br />
+However, the findings of _McCallum, A., & Nigam, K._ (1998) suggest that the multinomial model performs better for large vocabulary sizes (after about 1000 - the size of the vocabularies used in this project are around 15000-20000).
+
 ### Overview
 Requisites:
 <br />
