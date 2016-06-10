@@ -18,5 +18,5 @@ The project consists of three main parts:
  * [Document classification](https://github.com/S-Ercan/CrackedML/wiki/Document-classification)
 
 ## Results
-See [Results](https://github.com/S-Ercan/CrackedML/wiki/Results) for an overview of the results achieved.<br />
+See [Results](https://github.com/S-Ercan/CrackedML/wiki/Results) for an overview of the results achieved so far.<br />
 Currently, the multinomial Naive Bayes classifier can classify slightly more than 50% of the articles correctly.
