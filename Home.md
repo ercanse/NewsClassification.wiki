@@ -9,11 +9,9 @@ Scraping is done with the `lxml` library, text preprocessing with `NLTK` and mac
 The project consists of three main parts:
 * **Collecting**
  * Scrape news articles using `lxml`
- * For scraped articles older than a day, get the number of comments they have received by then
+ * Get number of comments for scraped articles older than a day
 * **Preprocessing**
- * Convert all text to lowercase
- * Remove punctuation marks
- * Remove stopwords using `NLTK`
+ * Convert text to lowercase, filter punctuation marks and stopwords
 * **Learning**
  * [Document classification](https://github.com/S-Ercan/CrackedML/wiki/Document-classification)
 
