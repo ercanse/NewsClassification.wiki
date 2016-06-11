@@ -11,7 +11,8 @@ The project consists of three main parts:
  * Scrape news articles using `lxml`
  * Get number of comments for scraped articles older than a day
 * **Preprocessing**
- * Convert text to lowercase, filter punctuation marks and stopwords
+ * Convert text to lowercase
+ * Filter punctuation marks and stopwords
 * **Learning**
  * [Document classification](https://github.com/S-Ercan/CrackedML/wiki/Document-classification)
 
